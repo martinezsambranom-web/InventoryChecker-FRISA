@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../InventoryCheckerTests/InventoryCheckerTests.csproj" />
+  <Project Path="InventoryChecker.csproj" />
+</Solution>
